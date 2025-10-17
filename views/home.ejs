@@ -1,0 +1,14 @@
+<ul>
+  <% userData.forEach(user => { %>
+    <li>
+      <h3><%= user.name %></h3>
+      <p>Email: <%= user.email %></p>
+      <% if(user.movieImg){ %>
+        <img src="/<%= user.movieImg %>" width="100">
+      <% } %>
+      <br>
+      <a href="/edit/<%= user._id %>">Edit</a>
+      <a href="/delete/<%= user._id %>">Delete</a>
+    </li>
+  <% }) %>
+</ul>
